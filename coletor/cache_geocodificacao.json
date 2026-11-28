@@ -76,6 +76,11 @@
 -46.6689958,
 "endereco"
 ],
+"Alameda dos Araés, 349": [
+-23.6112248,
+-46.6496682,
+"endereco"
+],
 "Alameda dos Araés, 544": [
 -23.6118367,
 -46.6514285,
@@ -221,6 +226,11 @@
 "Avenida Angélica, 1920": [
 -23.5491403,
 -46.6598137,
+"endereco"
+],
+"Avenida Angélica, 1946": [
+-23.5493278,
+-46.6598954,
 "endereco"
 ],
 "Avenida Aratãs, 1970": [
@@ -1022,6 +1032,11 @@
 -46.6331927,
 "endereco"
 ],
+"Avenida Lins de Vasconcelos, 1583": [
+-23.5820561,
+-46.6268199,
+"endereco"
+],
 "Avenida Lins de Vasconcelos, 317": [
 -23.5892316,
 -46.6348471,
@@ -1410,6 +1425,11 @@
 "Avenida Professor Alceu Maynard Araújo, 44": [
 -23.635827,
 -46.712449,
+"endereco"
+],
+"Avenida Professor Almeida Prado, 1280": [
+-23.5548745,
+-46.7330924,
 "endereco"
 ],
 "Avenida Professor Almeida Prado, 532": [
@@ -1983,6 +2003,11 @@
 -46.4843569,
 "rua"
 ],
+"Praça Alexandre Fleming": [
+-23.5595404,
+-46.587224,
+"rua"
+],
 "Praça Alexandre de Gusmão": [
 -23.563653,
 -46.6568022,
@@ -2151,6 +2176,11 @@
 "rua"
 ],
 "Praça Lorenzetti. - Rua Presidente Almeida Couto, 63": null,
+"Praça Louveira": [
+-23.5314878,
+-46.577629,
+"rua"
+],
 "Praça Maiará, 65": null,
 "Praça Manoel Vicente Netto": [
 -23.5133,
@@ -2211,6 +2241,11 @@
 "Praça Pedro Pereira da Costa": [
 -23.5740096,
 -46.6176325,
+"rua"
+],
+"Praça Pinheiro Raposo": [
+-23.5586593,
+-46.5850879,
 "rua"
 ],
 "Praça Pinheiro da Cunha": [
@@ -2453,6 +2488,11 @@
 -46.6629404,
 "endereco"
 ],
+"Rua Alba, 1308": [
+-23.6414883,
+-46.6549521,
+"endereco"
+],
 "Rua Alba, 2190": [
 -23.641488,
 -46.654952,
@@ -2565,6 +2605,11 @@
 "Rua Almino Afonso, 351": [
 -23.5255625,
 -46.4476741,
+"endereco"
+],
+"Rua Almirante Brasil, 327": [
+-23.5498387,
+-46.608002,
 "endereco"
 ],
 "Rua Almirante Luís Penido Burnier": [
@@ -3669,6 +3714,11 @@
 -46.63429,
 "endereco"
 ],
+"Rua Bicudo de Brito, 575": [
+-23.6397224,
+-46.6342901,
+"endereco"
+],
 "Rua Bimbarra, 29": [
 -23.5615958,
 -46.5549104,
@@ -3926,6 +3976,16 @@
 "Rua Canumá, 660": [
 -23.6364649,
 -46.6886991,
+"endereco"
+],
+"Rua Canuto Saraiva, 25": [
+-23.5590041,
+-46.6036714,
+"endereco"
+],
+"Rua Canuto Saraiva, 369": [
+-23.5619857,
+-46.6024807,
 "endereco"
 ],
 "Rua Canuto Saraiva, 452": [
@@ -4557,6 +4617,11 @@
 -23.689433,
 -46.792625,
 "endereco"
+],
+"Rua Corumbaiba": [
+-23.5693217,
+-46.5783549,
+"rua"
 ],
 "Rua Corumbataí, 99": [
 -23.418868,
@@ -6520,6 +6585,11 @@
 -46.6533333,
 "endereco"
 ],
+"Rua Haddock Lobo, 1730": [
+-23.5650227,
+-46.669678,
+"endereco"
+],
 "Rua Harmonia, 1275": [
 -23.5476173,
 -46.6919379,
@@ -6530,6 +6600,11 @@
 -23.539853,
 -46.6893008,
 "endereco"
+],
+"Rua Heitor Bariani": [
+-23.5320238,
+-46.5777527,
+"rua"
 ],
 "Rua Heitor Peixoto, 354": [
 -23.5750895,
@@ -6769,6 +6844,11 @@
 -46.6054729,
 "endereco"
 ],
+"Rua Iraci, 280": [
+-23.574248,
+-46.6918855,
+"endereco"
+],
 "Rua Irapará, 150": [
 -23.6224124,
 -46.7244909,
@@ -6853,6 +6933,11 @@
 "Rua Italva, 400": [
 -23.6243898,
 -46.605163,
+"endereco"
+],
+"Rua Itamaracá, 296": [
+-23.5530947,
+-46.5827199,
 "endereco"
 ],
 "Rua Itambé, 45": [
@@ -7043,6 +7128,11 @@
 "Rua Javari, 101": [
 -23.5539718,
 -46.6051471,
+"endereco"
+],
+"Rua Javari, 37": [
+-23.5539156,
+-46.6057003,
 "endereco"
 ],
 "Rua Jeronimo Pedroso Barros, 300": [
@@ -7739,6 +7829,11 @@
 -46.6561774,
 "endereco"
 ],
+"Rua Lorenzo Latorre, 147": [
+-23.4368732,
+-46.7517299,
+"endereco"
+],
 "Rua Lourenço de Almeida, 410": [
 -23.5907249,
 -46.6671772,
@@ -7943,6 +8038,11 @@
 -23.5957426,
 -46.6388405,
 "endereco"
+],
+"Rua Major Basílio": [
+-23.5586559,
+-46.5857002,
+"rua"
 ],
 "Rua Major Diogo": [
 -23.55281,
@@ -8989,6 +9089,11 @@
 -46.5444424,
 "endereco"
 ],
+"Rua Padre Leonel França, 54": [
+-23.5748201,
+-46.5764525,
+"endereco"
+],
 "Rua Padre Orlando Nogueira, 235": [
 -23.511825,
 -46.4672846,
@@ -9069,6 +9174,11 @@
 -46.5471133,
 "endereco"
 ],
+"Rua Paraupava, 17": [
+-23.547138,
+-46.592349,
+"rua"
+],
 "Rua Pascal, 1693": [
 -23.6222314,
 -46.669954,
@@ -9092,6 +9202,11 @@
 "Rua Pascoal Moreira, 338": [
 -23.5595737,
 -46.5890706,
+"endereco"
+],
+"Rua Pascoal Moreira, 94": [
+-23.5613455,
+-46.5900179,
 "endereco"
 ],
 "Rua Pascoal Pais, 320": [
@@ -9678,6 +9793,11 @@
 "Rua Raul dos Santos Machado, 25": [
 -23.6413907,
 -46.7704969,
+"endereco"
+],
+"Rua Realengo, 268": [
+-23.5430955,
+-46.7032611,
 "endereco"
 ],
 "Rua Redencao, 39": [
@@ -10342,6 +10462,16 @@
 "Rua São José das Espinharas, 400": [
 -23.604236,
 -46.532672,
+"endereco"
+],
+"Rua São José de Caiana, 2": [
+-23.4984422,
+-46.4981243,
+"endereco"
+],
+"Rua São José de Caiana, 221": [
+-23.4984422,
+-46.4981243,
 "endereco"
 ],
 "Rua São José de Caiana, 554": [
