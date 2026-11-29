@@ -602,6 +602,11 @@
 -46.644682,
 "endereco"
 ],
+"Avenida Doutor Gastão Vidigal": [
+-23.5187618,
+-46.7404945,
+"rua"
+],
 "Avenida Doutor Gastão Vidigal, 1946": [
 -23.5315696,
 -46.7368551,
@@ -627,6 +632,11 @@
 "Avenida Dr..eduardo Cotching, 1268": [
 -23.5635044,
 -46.5493023,
+"endereco"
+],
+"Avenida Duquesa de Goiás, 235": [
+-23.6094773,
+-46.7036561,
 "endereco"
 ],
 "Avenida Elísio Teixeira Leite, 966": [
@@ -1481,6 +1491,11 @@
 "Avenida Professor Fonseca Rodrigues, 899": [
 -23.546226,
 -46.716988,
+"endereco"
+],
+"Avenida Professor Francisco Morato, 1074": [
+-23.5795883,
+-46.7109149,
 "endereco"
 ],
 "Avenida Professor Francisco Morato, 4293": [
@@ -4270,6 +4285,11 @@
 -46.5904352,
 "endereco"
 ],
+"Rua Chamantá, 372": [
+-23.5807754,
+-46.5904352,
+"endereco"
+],
 "Rua Charles Darwin, 528": [
 -23.6550349,
 -46.6575857,
@@ -5636,6 +5656,16 @@
 "endereco"
 ],
 "Rua Engenheiro Edercio A. Paganini, 21": null,
+"Rua Engenheiro Luís Antônio Rantin Moutinho": [
+-23.5138841,
+-46.5046703,
+"rua"
+],
+"Rua Engenheiro Luís Antônio Rantin Moutinho, 296": [
+-23.5154789,
+-46.5035269,
+"endereco"
+],
 "Rua Engenheiro Prudente, 238": [
 -23.5724158,
 -46.6148829,
@@ -9600,6 +9630,11 @@
 "Rua Professor Anibal Cury, 299": [
 -23.522039,
 -46.512161,
+"endereco"
+],
+"Rua Professor Antônio Prudente, 194": [
+-23.565435,
+-46.6380357,
 "endereco"
 ],
 "Rua Professor Argemiro Luz, 02": [
