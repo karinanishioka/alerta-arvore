@@ -1866,6 +1866,11 @@
 -46.6315617,
 "endereco"
 ],
+"Avenida Santa Marina, 443": [
+-23.5027603,
+-46.6944346,
+"endereco"
+],
 "Avenida Santa Mônica": [
 -23.657945,
 -46.473883,
@@ -3505,6 +3510,11 @@
 -46.5382927,
 "endereco"
 ],
+"Rua Argentina, 812": [
+-23.5739653,
+-46.6718924,
+"endereco"
+],
 "Rua Ari Cajado, 36": [
 -23.5718604,
 -46.6139735,
@@ -3821,6 +3831,11 @@
 -46.6745378,
 "endereco"
 ],
+"Rua Banibas, 1266": [
+-23.5540252,
+-46.7110338,
+"endereco"
+],
 "Rua Banibas, 498": [
 -23.5540252,
 -46.7110338,
@@ -4129,6 +4144,11 @@
 "endereco"
 ],
 "Rua Bisp Eugenio Demazemod, 75": null,
+"Rua Bispo Eugênio Demazemod, 78": [
+-23.596518,
+-46.5633893,
+"endereco"
+],
 "Rua Blas do Prado, 206": [
 -23.4449063,
 -46.5920876,
@@ -7203,6 +7223,11 @@
 -46.6126187,
 "endereco"
 ],
+"Rua Guararapes, 1421": [
+-23.5248012,
+-46.7144518,
+"endereco"
+],
 "Rua Guaratinguetá, 289": [
 -23.471747,
 -46.541049,
@@ -8247,6 +8272,11 @@
 -46.6568993,
 "endereco"
 ],
+"Rua José Francisco Brandão, 330": [
+-23.5931156,
+-46.3933828,
+"endereco"
+],
 "Rua José Freire Junior, 417": [
 -23.5141402,
 -46.4387134,
@@ -8922,6 +8952,11 @@
 -46.6388405,
 "endereco"
 ],
+"Rua Major Alberto Barbosa, 115": [
+-23.528748,
+-46.5350884,
+"endereco"
+],
 "Rua Major Basílio": [
 -23.5586559,
 -46.5857002,
@@ -9421,6 +9456,11 @@
 -46.6327189,
 "endereco"
 ],
+"Rua Maxuero, 101": [
+-23.5084621,
+-46.5419011,
+"endereco"
+],
 "Rua Maçarico, 50": [
 -23.783451,
 -46.692981,
@@ -9757,6 +9797,11 @@
 "endereco"
 ],
 "Rua Narciso de Araújo, 779": null,
+"Rua Natal Basile, 11": [
+-23.5191754,
+-46.5534016,
+"endereco"
+],
 "Rua Nathanael Berg, 90": null,
 "Rua Natividade, 157": [
 -23.5970058,
@@ -9849,6 +9894,11 @@
 "endereco"
 ],
 "Rua Nilo Guerra, 238": [
+-23.6434112,
+-46.6665439,
+"endereco"
+],
+"Rua Nilo Guerra, 258": [
 -23.6434112,
 -46.6665439,
 "endereco"
@@ -9967,6 +10017,11 @@
 -23.5205236,
 -46.4453238,
 "endereco"
+],
+"Rua Orobó": [
+-23.5514206,
+-46.7163018,
+"rua"
 ],
 "Rua Orobó, 856": [
 -23.551421,
@@ -10511,6 +10566,11 @@
 -46.5775412,
 "endereco"
 ],
+"Rua Pitinga, 286": [
+-23.5939929,
+-46.5766272,
+"endereco"
+],
 "Rua Placido Vieira, 150": [
 -23.54702,
 -46.779665,
@@ -10737,6 +10797,11 @@
 "Rua Professor Filadelfo Azevedo, 400": [
 -23.588294,
 -46.670081,
+"endereco"
+],
+"Rua Professor Francisco Silveira Bueno, 18": [
+-23.6648579,
+-46.640022,
 "endereco"
 ],
 "Rua Professor Hasegawa, 808": [
@@ -10983,6 +11048,11 @@
 -23.5301981,
 -46.5205679,
 "endereco"
+],
+"Rua Rio Canabrava": [
+-23.5440768,
+-46.4441376,
+"rua"
 ],
 "Rua Rio Mamanguape, 276": [
 -23.5536134,
