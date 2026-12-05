@@ -208,6 +208,11 @@
 -46.4917428,
 "endereco"
 ],
+"Avenida Alexandre Mackenzie, 166": [
+-23.5380325,
+-46.7484548,
+"endereco"
+],
 "Avenida Alexios Jafet, 37": [
 -23.4290463,
 -46.7544688,
@@ -1182,6 +1187,11 @@
 -46.6348471,
 "endereco"
 ],
+"Avenida Lins de Vasconcelos, 356": [
+-23.565959,
+-46.6221616,
+"endereco"
+],
 "Avenida Lins de Vasconcelos, 616": [
 -23.5686636,
 -46.6220278,
@@ -1560,6 +1570,11 @@
 -23.5594616,
 -46.6966476,
 "rua"
+],
+"Avenida Pedroso de Morais, 1672": [
+-23.5602713,
+-46.6947191,
+"endereco"
 ],
 "Avenida Peri Ronchetti, 741": [
 -23.4620817,
@@ -3914,6 +3929,7 @@
 "endereco"
 ],
 "Rua Barão das Laranjeiras, 74": null,
+"Rua Barão de Abiaí, 26": null,
 "Rua Barão de Bananal, 1086": [
 -23.5336485,
 -46.6889505,
@@ -6279,6 +6295,7 @@
 -46.6165042,
 "endereco"
 ],
+"Rua Engenheiro Romeu Belluomini": null,
 "Rua Engenheiro Villares da Silva, 160": [
 -23.5387169,
 -46.4456365,
@@ -6798,6 +6815,11 @@
 -23.663915,
 -46.659439,
 "endereco"
+],
+"Rua Freguesia de Poiares": [
+-23.5559718,
+-46.4575253,
+"rua"
 ],
 "Rua Frei Antonio Faggiano": [
 -23.5516291,
@@ -10338,6 +10360,11 @@
 "Rua Paulo Andrighetti, 542": [
 -23.525716,
 -46.606341,
+"endereco"
+],
+"Rua Paulo Franco, 815": [
+-23.5350608,
+-46.7255276,
 "endereco"
 ],
 "Rua Paulo Frontim, 10": [
