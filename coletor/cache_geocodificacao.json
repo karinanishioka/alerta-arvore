@@ -111,6 +111,11 @@
 -46.6462451,
 "endereco"
 ],
+"Alameda dos Nhambiquaras, 511": [
+-23.6043132,
+-46.6567873,
+"endereco"
+],
 "Alameda dos Nhambiquaras, 583": [
 -23.60492,
 -46.6572124,
@@ -308,6 +313,11 @@
 -46.600584,
 "endereco"
 ],
+"Avenida Armando Ferrentini, 285": [
+-23.5743523,
+-46.6339219,
+"endereco"
+],
 "Avenida Arno, 280": [
 -23.564191,
 -46.6089112,
@@ -373,6 +383,11 @@
 "Avenida Brasil, 953": [
 -23.5730518,
 -46.6684581,
+"endereco"
+],
+"Avenida Brasílio Pereira de Melo, 185": [
+-23.5455095,
+-46.5169263,
 "endereco"
 ],
 "Avenida Brigadeiro Luis Antonio, 3126": [
@@ -1041,6 +1056,11 @@
 -46.492094,
 "rua"
 ],
+"Avenida Itaquera, 2829": [
+-23.5503338,
+-46.4971773,
+"endereco"
+],
 "Avenida Itaquera, 5889": [
 -23.5508107,
 -46.4775741,
@@ -1267,6 +1287,16 @@
 "Avenida Magalhães de Castro, 12000": [
 -23.598718,
 -46.697576,
+"endereco"
+],
+"Avenida Manuel Alves Soares": [
+-23.7249556,
+-46.6870622,
+"rua"
+],
+"Avenida Manuel Alves Soares, 1100": [
+-23.7257252,
+-46.6782775,
 "endereco"
 ],
 "Avenida Manuel Bandeira": [
@@ -1668,6 +1698,11 @@
 -46.6874864,
 "endereco"
 ],
+"Avenida Presidente Castelo Branco, 5000": [
+-23.5110639,
+-46.6841176,
+"endereco"
+],
 "Avenida Presidente Wilson, 2701": [
 -23.576753,
 -46.6005273,
@@ -1820,6 +1855,11 @@
 -23.5865804,
 -46.5467825,
 "endereco"
+],
+"Avenida Professor Luiz Ignácio de Anhaia Melo": [
+-23.6671035,
+-46.4973262,
+"rua"
 ],
 "Avenida Professor Maynard Araújo, 85": [
 -23.635827,
@@ -2189,6 +2229,11 @@
 -46.7783036,
 "endereco"
 ],
+"Avenida do Rio Bonito, 1699": [
+-23.6930922,
+-46.7015568,
+"endereco"
+],
 "Avenida do Rio Pequeno, 1159": [
 -23.5647003,
 -46.7502907,
@@ -2244,6 +2289,11 @@
 -23.5373723,
 -46.4757993,
 "rua"
+],
+"Avenida Álvaro Ramos, 2129": [
+-23.5537262,
+-46.5784443,
+"endereco"
 ],
 "Estrada Cocaia": [
 -23.7463594,
@@ -2402,6 +2452,11 @@
 "rua"
 ],
 "Praça Caetano Domênico": null,
+"Praça Clóvis Beviláqua, 127": [
+-23.5498723,
+-46.631838,
+"endereco"
+],
 "Praça Clóvis Beviláqua, 49": [
 -23.5515792,
 -46.6330282,
@@ -2673,6 +2728,7 @@
 -46.58592,
 "rua"
 ],
+"Praça Professor Osório de Almeida - Supressão Emergencial de, 01": null,
 "Praça Professor Osório de Almeida, 40": [
 -23.556372,
 -46.585729,
@@ -2812,6 +2868,7 @@
 -46.6387581,
 "endereco"
 ],
+"Rua Adelino da Fontoura": null,
 "Rua Ademar Martins Freitas, 214": [
 -23.495137,
 -46.747144,
@@ -3337,6 +3394,11 @@
 "Rua Angá, 962": [
 -23.5695012,
 -46.5412942,
+"endereco"
+],
+"Rua Anhaia, 391": [
+-23.5267167,
+-46.6437353,
 "endereco"
 ],
 "Rua Anibal de Matos, 196": [
@@ -4236,6 +4298,11 @@
 -46.7249597,
 "endereco"
 ],
+"Rua Belisário Campanha, 80": [
+-23.5025192,
+-46.6631888,
+"endereco"
+],
 "Rua Bellanti, 109": [
 -23.637141,
 -46.7099525,
@@ -4735,6 +4802,11 @@
 -23.5647061,
 -46.6929211,
 "rua"
+],
+"Rua Cardoso, 21": [
+-23.6057005,
+-46.6504937,
+"endereco"
 ],
 "Rua Carioba": [
 -23.4645938,
@@ -5466,9 +5538,29 @@
 -46.4607585,
 "endereco"
 ],
+"Rua Crato, 25": [
+-23.534069,
+-46.4849898,
+"endereco"
+],
 "Rua Crato, 383": [
 -23.534069,
 -46.48499,
+"endereco"
+],
+"Rua Cravorana, 125": [
+-23.4998724,
+-46.4610742,
+"endereco"
+],
+"Rua Crespo de Carvalho, 71": [
+-23.4828874,
+-46.6933131,
+"endereco"
+],
+"Rua Cristianópolis, 331": [
+-23.570966,
+-46.5842134,
 "endereco"
 ],
 "Rua Cristianópolis, 395": [
@@ -5920,6 +6012,11 @@
 -46.5167562,
 "endereco"
 ],
+"Rua Dona Lazarina de Lima Martins": [
+-23.4652391,
+-46.6111746,
+"rua"
+],
 "Rua Dona Matilde, 188": [
 -23.535388,
 -46.52581,
@@ -6109,6 +6206,11 @@
 -46.5962254,
 "endereco"
 ],
+"Rua Doutor Heitor Rodrigues de Souza, 56": [
+-23.6502886,
+-46.6367538,
+"endereco"
+],
 "Rua Doutor Heladio, 134": [
 -23.5312357,
 -46.5255266,
@@ -6239,6 +6341,11 @@
 -46.740012,
 "endereco"
 ],
+"Rua Doutor Martins de Oliveira": [
+-23.6084667,
+-46.7388403,
+"rua"
+],
 "Rua Doutor Mauricio de Lacerda, 322": null,
 "Rua Doutor Miguel Guimarães, 280": [
 -23.5271156,
@@ -6288,6 +6395,11 @@
 "Rua Doutor Ramiro de Azevedo, 80": [
 -23.6530657,
 -46.6963281,
+"endereco"
+],
+"Rua Doutor Renato Paes de Barros, 18": [
+-23.5788334,
+-46.67526,
 "endereco"
 ],
 "Rua Doutor Renato Paes de Barros, 410": [
@@ -6828,6 +6940,11 @@
 -46.4951901,
 "endereco"
 ],
+"Rua Fernando Falcão, 131": [
+-23.5550595,
+-46.5842973,
+"endereco"
+],
 "Rua Fernando Leger, 185": [
 -23.610163,
 -46.535402,
@@ -7224,9 +7341,19 @@
 -46.619369,
 "endereco"
 ],
+"Rua Gandavo, 378": [
+-23.5918216,
+-46.6431128,
+"endereco"
+],
 "Rua Gandavo, 550": [
 -23.591679,
 -46.644899,
+"endereco"
+],
+"Rua Gandavo, 577": [
+-23.5917862,
+-46.6451077,
 "endereco"
 ],
 "Rua Garça Morena, 200": [
@@ -7601,6 +7728,11 @@
 -46.7220214,
 "endereco"
 ],
+"Rua Guian, 160": [
+-23.6603741,
+-46.6479911,
+"endereco"
+],
 "Rua Guian, 322": [
 -23.6603741,
 -46.6479911,
@@ -7812,6 +7944,11 @@
 -46.5408346,
 "endereco"
 ],
+"Rua Iara, 123": [
+-23.5852455,
+-46.6736971,
+"endereco"
+],
 "Rua Ibere da Costa Franco, 160": [
 -23.5086916,
 -46.5056616,
@@ -7872,6 +8009,7 @@
 -46.5630133,
 "endereco"
 ],
+"Rua Il Sogno de Anarello, 33": null,
 "Rua Ilansa, 321": [
 -23.5800689,
 -46.5886445,
@@ -7926,6 +8064,11 @@
 "Rua Inhambu, 1531": [
 -23.606698,
 -46.67352,
+"endereco"
+],
+"Rua Inhangapi, 437": [
+-23.5894264,
+-46.577549,
 "endereco"
 ],
 "Rua Inspiração, 10": [
@@ -8099,6 +8242,11 @@
 -46.5028011,
 "rua"
 ],
+"Rua Itapuca": [
+-23.6249956,
+-46.7232768,
+"rua"
+],
 "Rua Itapura, 1529": [
 -23.5519565,
 -46.5647932,
@@ -8172,6 +8320,11 @@
 "Rua Jaborandi, 570": [
 -23.5209743,
 -46.5407677,
+"endereco"
+],
+"Rua Jaboticabal, 258": [
+-23.5603716,
+-46.5805064,
 "endereco"
 ],
 "Rua Jacape, 148": [
@@ -8308,6 +8461,11 @@
 "Rua Jerônimo de Mendonça, 21": [
 -23.553301,
 -46.593359,
+"endereco"
+],
+"Rua Joana D'arc, 29": [
+-23.5150445,
+-46.7678376,
 "endereco"
 ],
 "Rua Joao Candido de Lima, 168": [
@@ -8917,6 +9075,11 @@
 -46.4537289,
 "endereco"
 ],
+"Rua Kéia Nakamura": [
+-23.5822528,
+-46.4360431,
+"rua"
+],
 "Rua Lacedemônia, 254": [
 -23.6405024,
 -46.6712186,
@@ -8958,6 +9121,11 @@
 "endereco"
 ],
 "Rua Lateral Rua Conde Luiz Zonta, 334": null,
+"Rua Laudelino Vieira de Campos, 265": [
+-23.4944798,
+-46.7244384,
+"endereco"
+],
 "Rua Lauriano Fernandes Júnior": [
 -23.5201658,
 -46.7305806,
@@ -10204,6 +10372,11 @@
 -46.7778603,
 "endereco"
 ],
+"Rua Napoleão de Barros, 1058": [
+-23.5925548,
+-46.6434478,
+"endereco"
+],
 "Rua Napoleão de Barros, 715": [
 -23.5977766,
 -46.6435335,
@@ -10218,6 +10391,11 @@
 "Rua Natal Basile, 11": [
 -23.5191754,
 -46.5534016,
+"endereco"
+],
+"Rua Natal, 379": [
+-23.5624018,
+-46.582023,
 "endereco"
 ],
 "Rua Nathanael Berg, 90": null,
@@ -10994,6 +11172,11 @@
 -46.579046,
 "endereco"
 ],
+"Rua Pires da Mota, 1167": [
+-23.5705645,
+-46.6385584,
+"endereco"
+],
 "Rua Pires da Mota, 735": [
 -23.5681266,
 -46.6352036,
@@ -11285,6 +11468,11 @@
 "endereco"
 ],
 "Rua Professor Leonidio Alegretti, 602": null,
+"Rua Professor Machado Tolosa, 267": [
+-23.5487892,
+-46.5921067,
+"endereco"
+],
 "Rua Professor Miguel Russiano, 404": [
 -23.5366291,
 -46.5443289,
@@ -11401,6 +11589,11 @@
 -46.6388193,
 "endereco"
 ],
+"Rua R. D": [
+-23.7243089,
+-46.6847333,
+"rua"
+],
 "Rua Rafael Albarini, 120": [
 -23.5359834,
 -46.4418778,
@@ -11440,6 +11633,11 @@
 -23.5727827,
 -46.7105595,
 "endereco"
+],
+"Rua Recordações": [
+-23.5900836,
+-46.5428999,
+"rua"
 ],
 "Rua Redencao, 39": [
 -23.53653,
@@ -11510,6 +11708,11 @@
 "Rua Ribeirão Vermelho, 345": [
 -23.6117282,
 -46.5364194,
+"endereco"
+],
+"Rua Ricardo Cavatton, 227": [
+-23.5124171,
+-46.7029632,
 "endereco"
 ],
 "Rua Riga, 138": [
@@ -12104,6 +12307,11 @@
 -46.585593,
 "endereco"
 ],
+"Rua Siqueira Bueno, 2555": [
+-23.5570498,
+-46.5800268,
+"endereco"
+],
 "Rua Siqueira Bueno, 924": [
 -23.5467305,
 -46.5916085,
@@ -12446,6 +12654,11 @@
 -46.642736,
 "endereco"
 ],
+"Rua Tenente Pena, 379": [
+-23.5276895,
+-46.6447373,
+"endereco"
+],
 "Rua Tenora Catalã, 1": [
 -23.5927719,
 -46.4349917,
@@ -12457,6 +12670,11 @@
 "rua"
 ],
 "Rua Teodoro Mascarenhas, 45": [
+-23.5410417,
+-46.5312653,
+"endereco"
+],
+"Rua Teodoro Mascarenhas, 67": [
 -23.5410417,
 -46.5312653,
 "endereco"
@@ -12552,6 +12770,11 @@
 "endereco"
 ],
 "Rua Toutinegra, 344": [
+-23.5200392,
+-46.5222803,
+"endereco"
+],
+"Rua Toutinegra, 380": [
 -23.5200392,
 -46.5222803,
 "endereco"
@@ -12769,6 +12992,11 @@
 "Rua Vicente Amato Sobrinho, 800": [
 -23.44688,
 -46.741525,
+"endereco"
+],
+"Rua Vicente Leporace, 1204": [
+-23.6257143,
+-46.6709347,
 "endereco"
 ],
 "Rua Vicente Xavier": [
@@ -13026,9 +13254,24 @@
 -46.678682,
 "endereco"
 ],
+"Rua Zike Tuma": [
+-23.6840046,
+-46.6699873,
+"rua"
+],
+"Rua Zike Tuma, 1237": [
+-23.6840046,
+-46.6699873,
+"endereco"
+],
 "Rua da Cantareira, 306": [
 -23.5417332,
 -46.6295244,
+"endereco"
+],
+"Rua da Consolação, 717": [
+-23.5478339,
+-46.6482042,
 "endereco"
 ],
 "Rua da Consolação, 860": [
@@ -13089,6 +13332,11 @@
 "Rua da Mooca, 4264": [
 -23.5609836,
 -46.5848364,
+"endereco"
+],
+"Rua da Mooca, 4787": [
+-23.5616288,
+-46.580136,
 "endereco"
 ],
 "Rua da Paz, 569": [
@@ -13277,6 +13525,11 @@
 -46.6346554,
 "endereco"
 ],
+"Rua dos Americanos, 220": [
+-23.5225584,
+-46.6554923,
+"endereco"
+],
 "Rua dos Caciques, 19": [
 -23.6139354,
 -46.6327353,
@@ -13373,6 +13626,11 @@
 -46.691298,
 "endereco"
 ],
+"Rua dos Trilhos, 2176": [
+-23.5569418,
+-46.589426,
+"endereco"
+],
 "Rua dos Trilhos, 32": [
 -23.5533733,
 -46.5992687,
@@ -13452,6 +13710,11 @@
 "Travessa Roque Sálvia, 07": [
 -23.568121,
 -46.75302,
+"endereco"
+],
+"Travessa Túlio Quintiliano, 61": [
+-23.6052976,
+-46.7884093,
 "endereco"
 ],
 "Viaduto Júlio de Mesquita Filho, 1503": [
