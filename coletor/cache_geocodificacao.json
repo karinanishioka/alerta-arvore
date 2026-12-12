@@ -141,6 +141,11 @@
 -46.6568589,
 "endereco"
 ],
+"Alameda dos Tupiniquins, 905": [
+-23.6120658,
+-46.6591555,
+"endereco"
+],
 "Avenida Adolfo Pinheiro, 848": [
 -23.6459918,
 -46.7012726,
@@ -326,6 +331,11 @@
 "Avenida Armando Ferrentini, 285": [
 -23.5743523,
 -46.6339219,
+"endereco"
+],
+"Avenida Arno, 180": [
+-23.564191,
+-46.6089112,
 "endereco"
 ],
 "Avenida Arno, 280": [
@@ -2270,6 +2280,11 @@
 -46.6667632,
 "endereco"
 ],
+"Avenida Yervant Kissajikian, 1256": [
+-23.6732332,
+-46.6684989,
+"endereco"
+],
 "Avenida Zelina, 177": [
 -23.5889836,
 -46.5821043,
@@ -2485,6 +2500,11 @@
 "Estrada do Lageado Velho, 1490": [
 -23.5336104,
 -46.396653,
+"endereco"
+],
+"Estrada do M' Boi Mirim, 2298": [
+-23.6756978,
+-46.7536014,
 "endereco"
 ],
 "Largo Coração de Jesus, 51": [
@@ -2753,6 +2773,11 @@
 "rua"
 ],
 "Praça Maiará, 65": null,
+"Praça Maj. Guilherme Rudge, 128": [
+-23.5375844,
+-46.5891228,
+"endereco"
+],
 "Praça Major Guilherme Barbosa, 36": [
 -23.6084708,
 -46.6030002,
@@ -2888,6 +2913,12 @@
 "Praça Tito Pacheco, 7": [
 -23.681987,
 -46.642568,
+"endereco"
+],
+"Praça Umpei Hurano. - Rua Antônio Garcia, 10": null,
+"Praça Universo, 96": [
+-23.565404,
+-46.5434415,
 "endereco"
 ],
 "Praça Virgílio Lúcio": [
@@ -3104,6 +3135,11 @@
 "Rua Alagoas, 903": [
 -23.5451082,
 -46.6629404,
+"endereco"
+],
+"Rua Alasca, 126": [
+-23.6381021,
+-46.5153631,
 "endereco"
 ],
 "Rua Alba, 1308": [
@@ -9099,6 +9135,11 @@
 -46.5408739,
 "endereco"
 ],
+"Rua Jose Bento, 15": [
+-23.563439,
+-46.6165026,
+"endereco"
+],
 "Rua Jose Gaspar, 345": [
 -23.6625826,
 -46.6438802,
@@ -11288,6 +11329,11 @@
 -46.667356,
 "endereco"
 ],
+"Rua Otto de Alencar": [
+-23.5584627,
+-46.6258164,
+"rua"
+],
 "Rua Otto de Alencar, 200": [
 -23.5594516,
 -46.623828,
@@ -12404,6 +12450,11 @@
 -46.4441376,
 "rua"
 ],
+"Rua Rio Grande do Norte, 299": [
+-23.6741548,
+-46.6458977,
+"endereco"
+],
 "Rua Rio Mamanguape, 276": [
 -23.5536134,
 -46.4714785,
@@ -12951,6 +13002,11 @@
 "Rua Silveira Campos, 42": [
 -23.568459,
 -46.617824,
+"endereco"
+],
+"Rua Silveira da Mota, 29": [
+-23.5596467,
+-46.623172,
 "endereco"
 ],
 "Rua Silvia, 157": [
@@ -14296,6 +14352,11 @@
 "Rua dos Aflitos, 70": [
 -23.5561501,
 -46.6346554,
+"endereco"
+],
+"Rua dos Alpes, 50": [
+-23.5596131,
+-46.6198702,
 "endereco"
 ],
 "Rua dos Americanos, 220": [
