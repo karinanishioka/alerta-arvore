@@ -54,6 +54,11 @@
 -46.6611068,
 "endereco"
 ],
+"Alameda Maruás, 52": [
+-23.6217559,
+-46.6445261,
+"endereco"
+],
 "Alameda Ministro Rocha de Azevedo, 346": null,
 "Alameda Ribeiro da Silva, 275": [
 -23.5305671,
@@ -89,6 +94,11 @@
 "Alameda dos Arapanés, 1400": [
 -23.6087401,
 -46.6689958,
+"endereco"
+],
+"Alameda dos Araés, 1455": [
+-23.6169714,
+-46.6582079,
 "endereco"
 ],
 "Alameda dos Araés, 349": [
@@ -556,6 +566,11 @@
 -46.6530422,
 "endereco"
 ],
+"Avenida Ceci, 825": [
+-23.6167468,
+-46.6515253,
+"endereco"
+],
 "Avenida Cecí, 444": [
 -23.628745,
 -46.646501,
@@ -671,6 +686,11 @@
 "Avenida Divino Salvador, 12": [
 -23.6043269,
 -46.6607795,
+"endereco"
+],
+"Avenida Divino Salvador, 799": [
+-23.6084568,
+-46.655058,
 "endereco"
 ],
 "Avenida Diógenes Ribeiro de Lima, 705": [
@@ -1095,6 +1115,16 @@
 "Avenida Inácio Cunha Leme, 205": [
 -23.6903339,
 -46.7115988,
+"endereco"
+],
+"Avenida Iraí, 1586": [
+-23.6176399,
+-46.6544734,
+"endereco"
+],
+"Avenida Iraí, 2181": [
+-23.6209217,
+-46.650327,
 "endereco"
 ],
 "Avenida Irerê, 1431": [
@@ -2164,6 +2194,11 @@
 -23.5457769,
 -46.6433407,
 "endereco"
+],
+"Avenida São Miguel": [
+-23.4984267,
+-46.4641187,
+"rua"
 ],
 "Avenida São Miguel, 1151": [
 -23.4979654,
@@ -3627,6 +3662,11 @@
 "Rua Antonio Bonici, 428": [
 -23.4911171,
 -46.4834632,
+"endereco"
+],
+"Rua Antonio Camardo, 660": [
+-23.5490773,
+-46.5615405,
 "endereco"
 ],
 "Rua Antonio Canuti, 48": [
@@ -6996,6 +7036,11 @@
 -46.4884034,
 "rua"
 ],
+"Rua Ema Albani, 335": [
+-23.4507885,
+-46.7436997,
+"endereco"
+],
 "Rua Embaixador Câmara Canto, 109": [
 -23.500784,
 -46.71316,
@@ -7306,6 +7351,11 @@
 -46.50499,
 "endereco"
 ],
+"Rua Faustolo": [
+-23.5239378,
+-46.6883797,
+"rua"
+],
 "Rua Faustolo, 656": [
 -23.5236375,
 -46.6918251,
@@ -7314,6 +7364,11 @@
 "Rua Favania, 136": [
 -23.510127,
 -46.5164714,
+"endereco"
+],
+"Rua Felisbino dos Santos, 379": [
+-23.4924571,
+-46.7280309,
 "endereco"
 ],
 "Rua Felix Della Rosa, 185": [
@@ -8355,6 +8410,11 @@
 -46.604672,
 "endereco"
 ],
+"Rua Hisaji Morita": [
+-23.5714576,
+-46.4322256,
+"rua"
+],
 "Rua Honório Pena, 54": [
 -23.5332196,
 -46.5264944,
@@ -8580,6 +8640,11 @@
 "Rua Irapará, 150": [
 -23.6224124,
 -46.7244909,
+"endereco"
+],
+"Rua Iraúna, 1089": [
+-23.6116359,
+-46.6705165,
 "endereco"
 ],
 "Rua Iraúna, 643": [
@@ -8922,6 +8987,11 @@
 "Rua Jardim Tamoio, 786": [
 -23.5545831,
 -46.4398029,
+"endereco"
+],
+"Rua Jarinu, 730": [
+-23.5468397,
+-46.5755913,
 "endereco"
 ],
 "Rua Javari, 101": [
@@ -9395,6 +9465,11 @@
 -46.5683877,
 "endereco"
 ],
+"Rua José Queiroz dos Santos, 398": [
+-23.4853513,
+-46.7325165,
+"endereco"
+],
 "Rua José Teixeira da Silva, 33": [
 -23.5378745,
 -46.4815655,
@@ -9630,6 +9705,11 @@
 "Rua Laerte Assunção, 31": [
 -23.5729425,
 -46.6826138,
+"endereco"
+],
+"Rua Lago Caracares, 318": [
+-23.5010183,
+-46.3820583,
 "endereco"
 ],
 "Rua Lago Huron": [
@@ -12736,6 +12816,11 @@
 -46.4591249,
 "endereco"
 ],
+"Rua Santa Virginia, 100": [
+-23.5342428,
+-46.569683,
+"endereco"
+],
 "Rua Santa, 58": [
 -23.7028082,
 -46.6032442,
@@ -13082,6 +13167,11 @@
 "Rua Sirinhaem, 72": [
 -23.595461,
 -46.544082,
+"endereco"
+],
+"Rua Soares de Avelar, 102": [
+-23.6283858,
+-46.6420545,
 "endereco"
 ],
 "Rua Soares de Faria, 129": [
@@ -14146,6 +14236,11 @@
 "Rua da Mooca, 2732": [
 -23.555738,
 -46.598636,
+"endereco"
+],
+"Rua da Mooca, 2884": [
+-23.5558812,
+-46.5971684,
 "endereco"
 ],
 "Rua da Mooca, 3266": [
