@@ -1148,6 +1148,11 @@
 -46.692573,
 "rua"
 ],
+"Avenida Interlagos, 3501": [
+-23.6837938,
+-46.6874252,
+"endereco"
+],
 "Avenida Interlagos, 6535": [
 -23.6864561,
 -46.6939706,
@@ -6419,6 +6424,11 @@
 -46.5352736,
 "endereco"
 ],
+"Rua Demini, 477": [
+-23.5306023,
+-46.5352736,
+"endereco"
+],
 "Rua Demini, 93": [
 -23.5306023,
 -46.5352736,
@@ -7158,6 +7168,11 @@
 -46.490243,
 "endereco"
 ],
+"Rua Doutor Piragibe, 129": [
+-23.5064478,
+-46.5060497,
+"endereco"
+],
 "Rua Doutor Procópio Ribeiro dos Santos, 235": [
 -23.6550745,
 -46.6852145,
@@ -7690,6 +7705,11 @@
 "Rua Ezio Maranezi, 331": [
 -23.5564601,
 -46.4817475,
+"endereco"
+],
+"Rua Fabio Jose Bezerra, 97": [
+-23.5062739,
+-46.4846484,
 "endereco"
 ],
 "Rua Fajao, 89": [
@@ -9908,6 +9928,11 @@
 -46.4120307,
 "endereco"
 ],
+"Rua José Maria Lisboa, 662": [
+-23.5678954,
+-46.6581711,
+"endereco"
+],
 "Rua José Maria Pinto Zilli": [
 -23.6220339,
 -46.7449831,
@@ -10943,6 +10968,11 @@
 -46.4885546,
 "endereco"
 ],
+"Rua Marcondesia, 114": [
+-23.6426169,
+-46.6765608,
+"endereco"
+],
 "Rua Marcondésia, 419": [
 -23.6449936,
 -46.6781608,
@@ -11815,6 +11845,11 @@
 "Rua Nove de Julho, 630": [
 -23.6474041,
 -46.695137,
+"endereco"
+],
+"Rua Novo Oriente do Piauí, 800": [
+-23.4930344,
+-46.4990128,
 "endereco"
 ],
 "Rua Nádia, 368": [
@@ -13111,6 +13146,11 @@
 "endereco"
 ],
 "Rua Renato Rinald, 1426": null,
+"Rua Renato Rinaldi, 650": [
+-23.5511692,
+-46.5404079,
+"endereco"
+],
 "Rua República Dominicana": [
 -23.6145804,
 -46.7090177,
@@ -13565,6 +13605,7 @@
 -46.5055827,
 "endereco"
 ],
+"Rua Santo Antônio do Coqueiro, 145": null,
 "Rua Santo Estácio, 248": [
 -23.647482,
 -46.636401,
@@ -14154,6 +14195,11 @@
 "Rua Sócrates, 341": [
 -23.6575066,
 -46.6914064,
+"endereco"
+],
+"Rua Sócrates, 625": [
+-23.6597078,
+-46.6917443,
 "endereco"
 ],
 "Rua Tabacarana, 149": [
@@ -15060,6 +15106,11 @@
 "Rua das Açucenas, 46": [
 -23.592584,
 -46.702943,
+"endereco"
+],
+"Rua das Barcas, 115": [
+-23.6386265,
+-46.685638,
 "endereco"
 ],
 "Rua das Barcas, 284": [
