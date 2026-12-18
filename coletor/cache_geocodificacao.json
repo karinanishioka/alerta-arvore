@@ -19,6 +19,11 @@
 -46.666236,
 "endereco"
 ],
+"Alameda Gabriel Monteiro da Silva, 1875": [
+-23.574176,
+-46.6849398,
+"endereco"
+],
 "Alameda Gabriel Monteiro da Silva, 2628": [
 -23.5767695,
 -46.691614,
@@ -2274,6 +2279,11 @@
 "Avenida Salim Farah Maluf, 257": [
 -23.5831053,
 -46.5746096,
+"endereco"
+],
+"Avenida Santa Catarina, 1277": [
+-23.6446138,
+-46.6649141,
 "endereco"
 ],
 "Avenida Santa Catarina, 2785": [
@@ -5947,6 +5957,11 @@
 -46.6640595,
 "endereco"
 ],
+"Rua Clara Novello, 32": [
+-23.4761838,
+-46.7586101,
+"endereco"
+],
 "Rua Claudia, 153": [
 -23.6812591,
 -46.5448758,
@@ -5998,6 +6013,7 @@
 -46.712876,
 "endereco"
 ],
+"Rua Comen Artur Capodaglio, 750": null,
 "Rua Comendador Doutor Joaquim Gomes de Oliveira, 22": null,
 "Rua Comendador Eduardo Saccab, 351": [
 -23.6107664,
@@ -6838,6 +6854,11 @@
 "Rua Domingos Gonçalo, 52": [
 -23.6769335,
 -46.6872488,
+"endereco"
+],
+"Rua Domingos Pereda, 506": [
+-23.4758402,
+-46.7129495,
 "endereco"
 ],
 "Rua Domingos Silva, 303": [
@@ -11049,6 +11070,11 @@
 -46.5827429,
 "endereco"
 ],
+"Rua Manderá, 355": [
+-23.6011675,
+-46.5662638,
+"endereco"
+],
 "Rua Mandu, 207": [
 -23.5195764,
 -46.5203101,
@@ -12845,6 +12871,11 @@
 "Rua Peixoto, 190": [
 -23.5695975,
 -46.6292836,
+"endereco"
+],
+"Rua Peixoto, 352": [
+-23.5570795,
+-46.6555931,
 "endereco"
 ],
 "Rua Peixoto, 7": [
@@ -14894,6 +14925,11 @@
 "Rua Tokuchika Miki, 568": [
 -23.605849,
 -46.553553,
+"endereco"
+],
+"Rua Tomas de Sousa Vila Real, 383": [
+-23.5039993,
+-46.4804538,
 "endereco"
 ],
 "Rua Tomaz Izzo": [
