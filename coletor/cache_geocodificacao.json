@@ -263,6 +263,11 @@
 -46.7144554,
 "endereco"
 ],
+"Avenida Alda, 2200": [
+-23.6913637,
+-46.6277818,
+"endereco"
+],
 "Avenida Aldeia Manuel Antonio, 106": [
 -23.5436759,
 -46.4917428,
@@ -1407,6 +1412,11 @@
 "Avenida João Carlos da Silva Borges, 505": [
 -23.6340668,
 -46.7117763,
+"endereco"
+],
+"Avenida João Carlos da Silva Borges, 620": [
+-23.6359612,
+-46.7117278,
 "endereco"
 ],
 "Avenida João Dias": [
@@ -3411,6 +3421,11 @@
 -46.6351538,
 "endereco"
 ],
+"Rua Afonso Celso, 311": [
+-23.5941734,
+-46.6344142,
+"endereco"
+],
 "Rua Afonso Celso, 671": [
 -23.5974203,
 -46.6346476,
@@ -3446,6 +3461,11 @@
 -46.603762,
 "endereco"
 ],
+"Rua Agostinho Gomes, 601": [
+-23.5750141,
+-46.6046668,
+"endereco"
+],
 "Rua Agreste de Itabaiana, 374": [
 -23.524737,
 -46.486447,
@@ -3459,6 +3479,11 @@
 "Rua Agreste de Itabaiana, 399": [
 -23.524737,
 -46.486447,
+"endereco"
+],
+"Rua Agrimensor Sugaya, 217": [
+-23.5569846,
+-46.4451615,
 "endereco"
 ],
 "Rua Agripiano Barros, 242": [
@@ -5812,6 +5837,11 @@
 -46.6355186,
 "endereco"
 ],
+"Rua Catulo da Paixão Cearense, 757": [
+-23.6145916,
+-46.6296789,
+"endereco"
+],
 "Rua Cavalieri, 37": [
 -23.5528141,
 -46.5798271,
@@ -7342,6 +7372,7 @@
 -46.7244754,
 "endereco"
 ],
+"Rua Doutor João Batista de Bernardes de Lima, 233": null,
 "Rua Doutor João Batista de Lacerda, 441": [
 -23.551195,
 -46.586613,
@@ -9436,6 +9467,11 @@
 -46.577549,
 "endereco"
 ],
+"Rua Inocêncio Tobias, 75": [
+-23.5226182,
+-46.6729697,
+"endereco"
+],
 "Rua Inspetor Mario Teixeira, 441": [
 -23.5584919,
 -46.5655423,
@@ -9962,6 +9998,11 @@
 "Rua Joaquim Antônio Arruda, 218": [
 -23.4056359,
 -46.7543943,
+"endereco"
+],
+"Rua Joaquim Carlos, 396": [
+-23.5329532,
+-46.604634,
 "endereco"
 ],
 "Rua Joaquim Gonçalves, 222": [
@@ -11191,6 +11232,11 @@
 -46.542391,
 "endereco"
 ],
+"Rua Malacacheta, 118": [
+-23.511241,
+-46.5460328,
+"endereco"
+],
 "Rua Malmequer do Campo, 1235": [
 -23.586526,
 -46.4493885,
@@ -12031,6 +12077,11 @@
 "endereco"
 ],
 "Rua Monte Car, 1319": null,
+"Rua Monte Serrat, 380": [
+-23.5413949,
+-46.5619061,
+"endereco"
+],
 "Rua Monte dos Apalaches, 556": null,
 "Rua Monteiro Soares Filho, 449": [
 -23.588471,
@@ -12898,6 +12949,11 @@
 -46.7751836,
 "endereco"
 ],
+"Rua Paulo Orozimbo, 856": [
+-23.5749971,
+-46.6259952,
+"endereco"
+],
 "Rua Paulo Prado, 71": [
 -23.4728224,
 -46.5834272,
@@ -13048,6 +13104,11 @@
 "Rua Pelotas, 341": [
 -23.5819843,
 -46.6453185,
+"endereco"
+],
+"Rua Pelotas, 656": [
+-23.5835619,
+-46.6487506,
 "endereco"
 ],
 "Rua Pensilvânia, 354": [
@@ -14391,6 +14452,11 @@
 -46.4016549,
 "endereco"
 ],
+"Rua Serra de Botucatu, 1577": [
+-23.5416036,
+-46.5566118,
+"endereco"
+],
 "Rua Serra de Jaire, 1480": [
 -23.553838,
 -46.580039,
@@ -14783,6 +14849,11 @@
 "Rua São Quintino, 352": [
 -23.5174324,
 -46.5207812,
+"endereco"
+],
+"Rua São Samuel, 70": [
+-23.594592,
+-46.633741,
 "endereco"
 ],
 "Rua São Serapião, 587": [
@@ -16150,10 +16221,20 @@
 -46.5367482,
 "endereco"
 ],
+"Travessa Antonio Mesquita, 10": [
+-23.4974754,
+-46.6461005,
+"endereco"
+],
 "Travessa Antônio Dellepiane, 27": [
 -23.6192224,
 -46.5905162,
 "endereco"
+],
+"Travessa Bosque da Represa": [
+-23.6862796,
+-46.7378659,
+"rua"
 ],
 "Travessa Canapi, 68": [
 -23.6580215,
