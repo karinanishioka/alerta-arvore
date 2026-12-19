@@ -445,6 +445,11 @@
 -46.4845886,
 "endereco"
 ],
+"Avenida Brasil, 1151": [
+-23.5717939,
+-46.6698276,
+"endereco"
+],
 "Avenida Brasil, 1802": [
 -23.5726336,
 -46.668205,
@@ -1474,6 +1479,11 @@
 "Avenida Lavandisca, 204": [
 -23.6005307,
 -46.6674501,
+"endereco"
+],
+"Avenida Leonardo da Vinci, 1371": [
+-23.6373784,
+-46.6319708,
 "endereco"
 ],
 "Avenida Leonardo da Vinci, 2343": [
@@ -2788,6 +2798,11 @@
 "Estrada das Lágrimas, 2317": [
 -23.6351915,
 -46.5782106,
+"endereco"
+],
+"Estrada das Taipas, 80": [
+-23.44912,
+-46.7347474,
 "endereco"
 ],
 "Estrada de Itapecerica, 4659": [
@@ -6639,6 +6654,11 @@
 -46.5332581,
 "endereco"
 ],
+"Rua Curupacê, 140": [
+-23.5609903,
+-46.6014927,
+"endereco"
+],
 "Rua Curupacê, 197": [
 -23.5606838,
 -46.6009707,
@@ -9944,6 +9964,11 @@
 -46.7518971,
 "endereco"
 ],
+"Rua Jean Marot, 12": [
+-23.6882257,
+-46.7499789,
+"endereco"
+],
 "Rua Jeronimo Pedroso Barros, 300": [
 -23.5247293,
 -46.3925998,
@@ -10749,6 +10774,11 @@
 ],
 "Rua Lateral Rua Conde Luiz Zonta, 334": null,
 "Rua Laudelino Vieira de Campos, 265": [
+-23.4944798,
+-46.7244384,
+"endereco"
+],
+"Rua Laudelino Vieira de Campos, 360": [
 -23.4944798,
 -46.7244384,
 "endereco"
@@ -12652,6 +12682,11 @@
 -23.5492855,
 -46.48833,
 "endereco"
+],
+"Rua Padre Domênico": [
+-23.9147815,
+-46.7668298,
+"rua"
 ],
 "Rua Padre Estevão de Oliveira, 156": [
 -23.5474429,
@@ -16001,6 +16036,11 @@
 "Rua do Boqueirão, 605": [
 -23.6224852,
 -46.6125441,
+"endereco"
+],
+"Rua do Emissário, 110": [
+-23.5717754,
+-46.6946135,
 "endereco"
 ],
 "Rua do Estilo Barroco, 284": [
