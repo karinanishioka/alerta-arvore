@@ -1224,6 +1224,11 @@
 -46.543476,
 "endereco"
 ],
+"Avenida Henrique Chamma, 420": [
+-23.5893167,
+-46.6882572,
+"endereco"
+],
 "Avenida Henry Ford, 2155": [
 -23.5846875,
 -46.5937343,
@@ -1407,6 +1412,11 @@
 "Avenida Jamaris, 387": [
 -23.6063716,
 -46.6598183,
+"endereco"
+],
+"Avenida Jandira, 1237": [
+-23.612951,
+-46.6550355,
 "endereco"
 ],
 "Avenida Jandira, 831": [
@@ -2173,6 +2183,11 @@
 -46.6529316,
 "endereco"
 ],
+"Avenida Professor Ascendino Reis, 1245": [
+-23.5993147,
+-46.6514352,
+"endereco"
+],
 "Avenida Professor Ciro de Barros Resende, 315": [
 -23.6156798,
 -46.6533828,
@@ -2457,6 +2472,11 @@
 "endereco"
 ],
 "Avenida Santa Catarina, 1277": [
+-23.6446138,
+-46.6649141,
+"endereco"
+],
+"Avenida Santa Catarina, 1672": [
 -23.6446138,
 -46.6649141,
 "endereco"
@@ -2988,6 +3008,11 @@
 "Largo Coração de Jesus, 51": [
 -23.5332643,
 -46.6428567,
+"endereco"
+],
+"Largo Mestre de Aviz, 115": [
+-23.5950025,
+-46.6549726,
 "endereco"
 ],
 "Largo Nossa Senhora da Conceição": [
@@ -5413,6 +5438,11 @@
 -46.526937,
 "endereco"
 ],
+"Rua Bertioga, 516": [
+-23.6126059,
+-46.6335391,
+"endereco"
+],
 "Rua Betari, 357": [
 -23.5274795,
 -46.5461092,
@@ -5790,6 +5820,11 @@
 -46.4977621,
 "endereco"
 ],
+"Rua Canes, 251": [
+-23.680509,
+-46.7067676,
+"endereco"
+],
 "Rua Canhoba, 46": [
 -23.4071677,
 -46.7432646,
@@ -6133,6 +6168,11 @@
 "Rua Caxirim, 66": [
 -23.604791,
 -46.557002,
+"endereco"
+],
+"Rua Cayowaa, 1727": [
+-23.5425316,
+-46.6865452,
 "endereco"
 ],
 "Rua Cayowaa, 607": [
@@ -6486,6 +6526,11 @@
 -46.700997,
 "endereco"
 ],
+"Rua Conego Eugenio Leite, 505": [
+-23.5644,
+-46.6803672,
+"endereco"
+],
 "Rua Conselheiro Brotero, 1057": [
 -23.535663,
 -46.660165,
@@ -6820,6 +6865,11 @@
 -23.671525,
 -46.779839,
 "rua"
+],
+"Rua Cotovia Branca, 10": [
+-23.7495451,
+-46.6603537,
+"endereco"
 ],
 "Rua Crato, 208": [
 -23.4565325,
@@ -10406,6 +10456,7 @@
 -46.4386809,
 "endereco"
 ],
+"Rua Joana Avancine, 101": null,
 "Rua Joana D'arc, 29": [
 -23.5150445,
 -46.7678376,
@@ -10980,6 +11031,16 @@
 "Rua João Kopke, 169": [
 -23.5261894,
 -46.6339819,
+"endereco"
+],
+"Rua João Lourenço, 61": [
+-23.5899441,
+-46.6698224,
+"endereco"
+],
+"Rua João Luís Vives, 41": [
+-23.5941028,
+-46.6271776,
 "endereco"
 ],
 "Rua João Maria Carmona, 125": [
@@ -12300,6 +12361,11 @@
 "endereco"
 ],
 "Rua Martin Cachá, 57": null,
+"Rua Martiniano de Carvalho, 594": [
+-23.5641193,
+-46.6423487,
+"endereco"
+],
 "Rua Martiniano de Carvalho, 927": [
 -23.5669483,
 -46.6431639,
@@ -14116,6 +14182,11 @@
 "Rua Professor Brito Machado, 550": [
 -23.533493,
 -46.450799,
+"endereco"
+],
+"Rua Professor Candido Nogueira, 284": [
+-23.703139,
+-46.7052159,
 "endereco"
 ],
 "Rua Professor Carlos Rizzini, 170": [
