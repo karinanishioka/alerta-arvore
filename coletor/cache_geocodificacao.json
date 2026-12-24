@@ -2294,6 +2294,11 @@
 -46.5467825,
 "endereco"
 ],
+"Avenida Professor Luiz Ignácio de Anhaia Mello, 2580": [
+-23.5869875,
+-46.5466119,
+"endereco"
+],
 "Avenida Professor Luiz Ignácio de Anhaia Melo": [
 -23.6671035,
 -46.4973262,
@@ -5257,6 +5262,11 @@
 -46.562121,
 "endereco"
 ],
+"Rua Baumann": [
+-23.5383985,
+-46.7283578,
+"rua"
+],
 "Rua Baumann, 250": [
 -23.5301141,
 -46.735773,
@@ -5856,6 +5866,11 @@
 "Rua Capitão Oliveira Carvalho, 527": [
 -23.439427,
 -46.728108,
+"endereco"
+],
+"Rua Capitão Pacheco e Chaves, 1056": [
+-23.5817977,
+-46.5876286,
 "endereco"
 ],
 "Rua Capitão Venceslau Japiassu Aragao, 107": [
@@ -7386,6 +7401,7 @@
 -46.5230388,
 "endereco"
 ],
+"Rua Dona Helena Pereira de Moraes, 200": null,
 "Rua Dona Ida, 127": [
 -23.679945,
 -46.431024,
@@ -8134,6 +8150,11 @@
 "endereco"
 ],
 "Rua Emílio Sorrentido, 60": null,
+"Rua Emílio de Sousa Docca, 700": [
+-23.6566246,
+-46.6576186,
+"endereco"
+],
 "Rua Eneas Camargo": [
 -23.4162011,
 -46.8065402,
@@ -16639,6 +16660,11 @@
 "Rua das Petunias, 157": [
 -23.6045021,
 -46.5350155,
+"endereco"
+],
+"Rua das Seringueiras, 189": [
+-23.7381535,
+-46.5711758,
 "endereco"
 ],
 "Rua das Seringueiras, 198": [
