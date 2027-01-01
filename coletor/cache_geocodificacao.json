@@ -7482,6 +7482,11 @@
 -46.6654743,
 "endereco"
 ],
+"Rua Diogo Jácome, 224": [
+-23.5939307,
+-46.6659029,
+"endereco"
+],
 "Rua Diogo Vaz, 301": [
 -23.5626842,
 -46.6282328,
@@ -8390,6 +8395,11 @@
 "Rua Eduardo Viana, 163": [
 -23.5188502,
 -46.6548557,
+"endereco"
+],
+"Rua Eduardo Vicente Nasser, 311": [
+-23.4655191,
+-46.6098894,
 "endereco"
 ],
 "Rua Eduardo, 491": [
@@ -12685,6 +12695,11 @@
 -46.6423284,
 "endereco"
 ],
+"Rua Maria Curupaiti, 706": [
+-23.5012463,
+-46.6435638,
+"endereco"
+],
 "Rua Maria Emilia, 52": [
 -23.6905302,
 -46.5889149,
@@ -14165,6 +14180,7 @@
 -46.7751836,
 "endereco"
 ],
+"Rua Paulo Ornellas Carvalho de Barros": null,
 "Rua Paulo Orozimbo, 856": [
 -23.5749971,
 -46.6259952,
@@ -15378,6 +15394,11 @@
 "Rua Rui Pirozzelli, 209": [
 -23.4898949,
 -46.4794126,
+"endereco"
+],
+"Rua Rui de Morais Apocalipse, 312": [
+-23.4736754,
+-46.6845074,
 "endereco"
 ],
 "Rua Ruivinha, 213": [
